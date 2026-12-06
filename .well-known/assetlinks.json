@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "ru.bagma_d.ph_traker",
+        "sha256_cert_fingerprints": ["27:21:69:34:7D:2C:C9:06:FB:AA:BE:01:A3:64:24:E7:6A:BE:42:B8:78:42:7E:8F:E3:AF:6C:20:ED:0B:33:81"]
+      }
+    }]
